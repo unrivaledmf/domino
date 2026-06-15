@@ -1,0 +1,6 @@
+{
+  "name": "Fadil Domino",
+  "description": "Premium multiplayer domino gaple web game with smart bots and animated board.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
